@@ -1,12 +1,9 @@
-Team and repository tags
-========================
+puppet-glance
+=============
 
-[![Team and repository tags](https://governance.openstack.org/tc/badges/puppet-glance.svg)](https://governance.openstack.org/tc/reference/tags/index.html)
+![Repository tags](https://governance.openstack.org/tc/badges/puppet-glance.svg)
 
 <!-- Change things from this point on -->
-
-glance
-=======
 
 #### Table of Contents
 
